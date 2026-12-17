@@ -2,26 +2,31 @@
 
 ## My Name
 
-Write your name.
+Bhargavi Shree N
 
 ## What I Learned in Foundation Month
 
-Write at least three things you learned.
+I learned how  to write pseudocode, algorithms and logics.
+It helped mthink step by step and solve problems in a logical way.
 
 ## Why I Selected Python
 
-Write your reason in your own words.
+I am comfortable with python
 
 ## My Career Goal
 
-Write the role you want to achieve.
+software developer and testing
 
 ## What I Understood Today
 
-Complete these sentences:
+I learnt how to create github repository
 
 Programming means:
+ it is language used to communicate with a computer
 
 Python is:
 
+Intermidiate language
+   
 In this track, I will learn:
+I will learn Python full stack
